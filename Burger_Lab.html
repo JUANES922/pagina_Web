@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BB BURGER | Sabor Sin Límites</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <a href="#">Ayuda</a>
+            <a href="#">Pedidos y devoluciones</a>
+            <a href="#">Tarjeta de regalo</a>
+            <a href="#">Únete al club BB</a>
+        </div>
+    </div>
+
+    <!-- NAVBAR PRINCIPAL -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="60" height="60" fill="#d32f2f"/>
+                    <text x="30" y="38" font-family="Arial, sans-serif" font-weight="900" font-size="24" fill="white" text-anchor="middle">BB</text>
+                </svg>
+            </a>
+
+            <!-- Menú Principal -->
+            <ul class="nav-menu">
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#menu">MENÚ</a></li>
+                <li><a href="#promos" style="color: #d32f2f; font-weight: 700;">HASTA 30% OFF</a></li>
+                <li><a href="#nosotros">NOSOTROS</a></li>
+            </ul>
+
+            <!-- Búsqueda e Iconos -->
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Buscar...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <a href="#" class="nav-icon"><i class="fas fa-user"></i></a>
+                <a href="#" class="nav-icon"><i class="fas fa-heart"></i></a>
+                <a href="#" class="nav-icon cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-subtitle">NUEVA COLECCIÓN 2024</h2>
+            <h1 class="hero-title">SABOR<br>SIN<br>LÍMITES</h1>
+            <p class="hero-text">Cada mordida es una aventura. Ingredientes frescos, pasión infinita.</p>
+            <a href="#menu" class="btn-hero">ORDENAR AHORA</a>
+        </div>
+        <div class="hero-image">
+            <img src="9c990901-0b8c-40b6-b8e0-dccf644a0f0f.jpg" alt="BB Burger Premium">
+        </div>
+    </section>
+
+    <!-- MENÚ DESTACADO -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">LO MÁS PEDIDO</h2>
+            <div class="products-grid">
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80" alt="The Classic">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">LA DE SIEMPRE</span>
+                        <h3 class="product-name">LA CLÁSICA</h3>
+                        <p class="product-description">Como la que te prepara tu mamá, pero mejor. Carne jugosa, queso que se derrite y esos vegetales fresquitos.</p>
+                        <span class="product-price">$52.000 COP</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80" alt="Double Power">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">PARA LOS VALIENTES</span>
+                        <h3 class="product-name">DOBLE PODER</h3>
+                        <p class="product-description">Cuando tienes mucha hambre y no te conformas con menos. Doble carne, triple queso y bacon crujiente.</p>
+                        <span class="product-price">$68.000 COP</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="tu-hamburguesa-real.jpg" alt="Hamburguesa Especial">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">LA DE LA CASA</span>
+                        <h3 class="product-name">ESPECIAL BB</h3>
+                        <p class="product-description">Nuestra especialidad: pan tostado con ajonjolí, carne al punto, vegetales frescos y nuestra salsa secreta.</p>
+                        <span class="product-price">$58.000 COP</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80" alt="Bacon Deluxe">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">PARA DARSE LUJO</span>
+                        <h3 class="product-name">BACON DELUXE</h3>
+                        <p class="product-description">Para cuando quieres darte un gustito especial. Carne premium, bacon ahumado y queso azul.</p>
+                        <span class="product-price">$76.000 COP</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="view-all">
+                <a href="#" class="btn-outline">VER MENÚ COMPLETO</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>BB BURGER</h3>
+                    <p>Sabor sin límites.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>ENLACES</h4>
+                    <ul>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>CONTACTO</h4>
+                    <ul>
+                        <li>📍 Calle Principal 123</li>
+                        <li>📞 +57 300 123 4567</li>
+                        <li>✉️ hola@bbburger.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>HORARIOS</h4>
+                    <ul>
+                        <li>Lun - Jue: 12pm - 10pm</li>
+                        <li>Vie - Sáb: 12pm - 12am</li>
+                        <li>Dom: 1pm - 9pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BB BURGER. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
